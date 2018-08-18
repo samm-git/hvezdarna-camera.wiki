@@ -2,7 +2,8 @@
 ![Schematic](https://raw.githubusercontent.com/samm-git/hvezdarna-camera/master/images/hvezdarna.png)
 ## Hardware
 ### Camera
-![](https://raw.githubusercontent.com/samm-git/hvezdarna-camera/master/images/camera-bresser.jpg)
+<img width="200" height="165"  alt="Bresser Camera" src="https://raw.githubusercontent.com/samm-git/hvezdarna-camera/master/images/camera-bresser.jpg">
+
 
 Could be connected using WiFi (proprietary Android application) or using MiniUSB socket (visible as UVC camera).
 
@@ -20,8 +21,12 @@ Could be connected using WiFi (proprietary Android application) or using MiniUSB
    0rgb
    bgr0
 ```
+### PowerBank
+Anything with 5V output should work. Probably good idea to have charge indication
+### Computer
+Should it be RPi3? Or we can take a look on some alternatives? What is a streaming capacity of the Quad-Core BCM2837B0 1.4 GHz? How long it will live on USB power supply?
 
-## Software
+### Requirements
 Software should be able to:
 - Capture input stream
 - Display it on the connected monitor
