@@ -20,3 +20,11 @@ Could be connected using WiFi (proprietary Android application) or using MiniUSB
    0rgb
    bgr0
 ```
+
+## Software
+Software should be able to:
+- Capture input stream
+- Display it on the connected monitor
+- Stream to the internet?!?
+- Stream to the local WIFI AP (subject to experiment)
+- Stream to facebook or/and youtube? 
