@@ -1,7 +1,6 @@
 ## Goal
-
+![Schematic](https://raw.githubusercontent.com/samm-git/hvezdarna-camera/master/images/hvezdarna.png)
 ## Hardware
-
 ### Camera
 ![](https://raw.githubusercontent.com/samm-git/hvezdarna-camera/master/images/camera-bresser.jpg)
 
