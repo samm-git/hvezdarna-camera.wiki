@@ -28,3 +28,4 @@ Software should be able to:
 - Stream to the internet?!?
 - Stream to the local WIFI AP (subject to experiment)
 - Stream to facebook or/and youtube? 
+- Free and OpenSource
